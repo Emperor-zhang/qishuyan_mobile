@@ -1,0 +1,138 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "固定资产管理"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "page_assetquery",
+      "pages": [
+        {
+          "path": "pages/assetinfoquery/index",
+          "style": {
+            "navigationBarTitleText": "资产信息查询"
+          }
+        },
+        {
+          "path": "pages/assetinfo/assetcheck",
+          "style": {
+            "navigationBarTitleText": "资产盘点"
+          }
+        },
+        {
+          "path": "pages/assetinfo/assetinfodetails",
+          "style": {
+            "navigationBarTitleText": "资产信息查询"
+          }
+        },
+        {
+          "path": "pages/assetinfo/assetservice",
+          "style": {
+            "navigationBarTitleText": "资产维修"
+          }
+        },
+        {
+          "path": "pages/assetinfo/assetcirculate",
+          "style": {
+            "navigationBarTitleText": "资产借还"
+          }
+        },
+        {
+          "path": "pages/assetinfo/assetfiles",
+          "style": {
+            "navigationBarTitleText": "附件"
+          }
+        },
+        {
+          "path": "pages/assetcheckgroup/index",
+          "style": {
+            "navigationBarTitleText": "资产盘点计划"
+          }
+        }
+      ]
+    },
+    {
+      "root": "page_check",
+      "pages": [
+        {
+          "path": "pages/checkrecord/index",
+          "style": {
+            "navigationBarTitleText": "盘点记录"
+          }
+        },
+        {
+          "path": "pages/checkrecordinfo/index",
+          "style": {
+            "navigationBarTitleText": "资产详情"
+          }
+        },
+        {
+          "path": "pages/checkrecordinfo/recordcount/index",
+          "style": {
+            "navigationBarTitleText": "盘点记录"
+          }
+        },
+        {
+          "path": "pages/circulatecord/index",
+          "style": {
+            "navigationBarTitleText": "借还记录"
+          }
+        },
+        {
+          "path": "pages/checkplan/index",
+          "style": {
+            "navigationBarTitleText": "资产详情"
+          }
+        }
+      ]
+    }
+  ],
+  "tabBar": {
+    "color": "#B5B5B5",
+    "selectedColor": "#008EDB",
+    "backgroundColor": "#fff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "./static/styles/icon/home.png",
+        "selectedIconPath": "./static/styles/icon/home_on.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "./static/styles/icon/mine.png",
+        "selectedIconPath": "./static/styles/icon/mine_on.png"
+      }
+    ]
+  },
+
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#008bd5",
+    "backgroundColor": "#eee"
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+    }
+  }
+}
